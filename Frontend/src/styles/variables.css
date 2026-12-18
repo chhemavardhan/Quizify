@@ -1,0 +1,84 @@
+/* ==========================================================
+   Quizify design tokens (CSS variables)
+   Change a value here and it updates the whole website.
+   ========================================================== */
+:root {
+  /* Blue palette */
+  --blue-50: #eff6ff;
+  --blue-100: #dbeafe;
+  --blue-200: #bfdbfe;
+  --blue-300: #93c5fd;
+  --blue-400: #60a5fa;
+  --blue-500: #3b82f6;
+  --blue-600: #2563eb;
+  --blue-700: #1d4ed8;
+  --blue-800: #1e40af;
+  --blue-900: #1e3a8a;
+  --blue-950: #0b1f5c;
+  --sky: #38bdf8;
+  --cyan: #22d3ee;
+  --white: #ffffff;
+
+  /* Semantic colours */
+  --primary: var(--blue-600);
+  --primary-dark: var(--blue-700);
+  --accent: var(--sky);
+  --success: #16a34a;
+  --success-bg: #dcfce7;
+  --warning: #d97706;
+  --warning-bg: #fef3c7;
+  --danger: #dc2626;
+  --danger-bg: #fee2e2;
+
+  /* Text */
+  --text: #0f172a;
+  --text-muted: #475569;
+  --text-light: #94a3b8;
+
+  /* Surfaces and borders */
+  --bg: #f4f8ff;
+  --surface: #ffffff;
+  --border: rgba(37, 99, 235, 0.15);
+  --border-strong: rgba(37, 99, 235, 0.3);
+
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.68);
+  --glass-bg-strong: rgba(255, 255, 255, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.85);
+  --glass-blur: blur(16px);
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #38bdf8 0%, #2563eb 55%, #1d4ed8 100%);
+  --gradient-dark: linear-gradient(180deg, #0b1f5c 0%, #1e3a8a 55%, #1d4ed8 100%);
+  --gradient-soft: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+
+  /* Shadows and glow */
+  --shadow-sm: 0 2px 8px rgba(30, 64, 175, 0.08);
+  --shadow-md: 0 8px 24px rgba(30, 64, 175, 0.12);
+  --shadow-lg: 0 20px 50px rgba(30, 64, 175, 0.18);
+  --glow: 0 0 22px rgba(56, 189, 248, 0.55), 0 6px 20px rgba(37, 99, 235, 0.35);
+  --glow-soft: 0 0 18px rgba(56, 189, 248, 0.35);
+
+  /* Shape */
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --radius-full: 999px;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+
+  /* Typography */
+  --font: 'Poppins', 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+
+  /* Motion */
+  --transition: 0.25s ease;
+  --sidebar-width: 262px;
+}
